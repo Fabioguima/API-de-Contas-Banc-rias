@@ -1,0 +1,34 @@
+### Criar conta
+POST http://localhost:8080/contas
+Content-Type: application/json
+
+{
+  "numeroConta": "0004",
+  "nomeTitular": "Maria Souza",
+  "ativa": true
+}
+
+### Listar contas
+GET http://localhost:8080/contas
+
+### Buscar conta
+GET http://localhost:8080/contas/1
+
+### Depositar
+PUT http://localhost:8080/contas/1/depositar
+Content-Type: application/json
+
+{
+  "valor": 100.0
+}
+
+### Sacar
+PUT http://localhost:8080/contas/1/sacar
+Content-Type: application/json
+
+{
+  "valor": 50.0
+}
+
+### Alterar status
+PUT http://localhost:8080/contas/1/status?ativa=false
